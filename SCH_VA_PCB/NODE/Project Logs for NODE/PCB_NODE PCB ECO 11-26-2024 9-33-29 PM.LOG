@@ -1,0 +1,11 @@
+Change Component DesignItemId : Designator=C_3 Old DesignItemId=Tu Hoa 1000uF 10V 10x12 New DesignItemId=Tu Hoa 1000uF 16V 8x20
+Change Component Footprint: Designator=C_3 Old Footprint=tu hoa 10mm New Footprint=tu hoa 8mm
+Change Component Comment : Designator=C_3 Old Comment=1000uF/16V New Comment=1000uF
+Change component parameters: Designator = "C_3" ("C_3"); Footprint = "tu hoa 10mm"; UniqueID = "\QPTHZVNJ" ("\QPTHZVNJ")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH008300"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? Hóa 1000uF 16V 8x20MM"; VariantName = "[No Variations]"
+Added Room: Name=SCH_TRAM_PHAT

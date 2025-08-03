@@ -1,0 +1,69 @@
+{
+  "project_info": {
+    "project_number": "218682233386",
+    "firebase_url": "https://do-an-2-lora-default-rtdb.firebaseio.com",
+    "project_id": "do-an-2-lora",
+    "storage_bucket": "do-an-2-lora.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:218682233386:android:b5d1cef00c00027574a953",
+        "android_client_info": {
+          "package_name": "com.example.do_an_2_lora_and_modbus"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "218682233386-5cco9amsgeqlibgn2kb9t2kp9p6jhjvl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-RIN5IVTums1AYDmsO3IyoRbRWXHFDRY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "218682233386-5cco9amsgeqlibgn2kb9t2kp9p6jhjvl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:218682233386:android:0b5ee9cd81d85aed74a953",
+        "android_client_info": {
+          "package_name": "com.example.hethong_lora_modbus"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "218682233386-5cco9amsgeqlibgn2kb9t2kp9p6jhjvl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-RIN5IVTums1AYDmsO3IyoRbRWXHFDRY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "218682233386-5cco9amsgeqlibgn2kb9t2kp9p6jhjvl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

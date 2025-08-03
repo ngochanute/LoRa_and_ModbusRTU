@@ -1,0 +1,30 @@
+Added Component: Designator=CAM BIEN SHT20 + RELAY(KF4-5)
+Add component (AddParameter): Name = "ComponentLink1 Description"; Value = "Manufacturer"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1 URL"; Value = "http://www.we-online.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2 Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2 URL"; Value = "http://katalog.we-online.de/em/datasheet/6911337100xx.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created By"; Value = "Baojun Chen"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created Date"; Value = "4-Aug-15"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "W¨¹rth Elektronik eiSos GmbH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NoPins"; Value = "4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNo"; Value = "691133710004"; VariantName = "[No Variations]"
+Added Component: Designator=Lora Ra-02 AI-Thinker_(RA-02_AIT)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Ai-Thinker"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = "RefDes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=12V Pin=CAM BIEN SHT20 + RELAY-3
+Added Pin To Net: NetName=GND Pin=CAM BIEN SHT20 + RELAY-4
+Added Pin To Net: NetName=GND Pin=Lora Ra-02 AI-Thinker_-1
+Added Pin To Net: NetName=GND Pin=Lora Ra-02 AI-Thinker_-2
+Added Pin To Net: NetName=3.3V1 Pin=Lora Ra-02 AI-Thinker_-3
+Added Pin To Net: NetName=D0 Pin=Lora Ra-02 AI-Thinker_-4
+Added Pin To Net: NetName=D1 Pin=Lora Ra-02 AI-Thinker_-5
+Added Pin To Net: NetName=GND Pin=Lora Ra-02 AI-Thinker_-9
+Added Pin To Net: NetName=D5 Pin=Lora Ra-02 AI-Thinker_-12
+Added Pin To Net: NetName=D6 Pin=Lora Ra-02 AI-Thinker_-13
+Added Pin To Net: NetName=D7 Pin=Lora Ra-02 AI-Thinker_-14
+Added Pin To Net: NetName=D8 Pin=Lora Ra-02 AI-Thinker_-15
+Added Pin To Net: NetName=GND Pin=Lora Ra-02 AI-Thinker_-16
+Added Member To Class: ClassName=SCH_NODE Member=Component CAM BIEN SHT20 + RELAY KF4
+Added Member To Class: ClassName=SCH_NODE Member=Component Lora Ra-02 AI-Thinker_ RA-02
+Added Room: Name=SCH_NODE

@@ -1,0 +1,192 @@
+Added Component: Designator=C1(JP15-C2T)
+Add component (AddParameter): Name = "ComponentLink1 Description"; Value = "Manufacturer"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.we-online.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2 Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://katalog.we-online.de/em/datasheet/6130xx21821.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created by"; Value = "Karrer Zheng"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created Date"; Value = "29 March 2013"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "W¨¹rth Elektronik eiSos GmbH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NoPins"; Value = "30"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "partNo"; Value = "61303021821"; VariantName = "[No Variations]"
+Added Component: Designator=C2(JP15-C2T)
+Add component (AddParameter): Name = "ComponentLink1 Description"; Value = "Manufacturer"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.we-online.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2 Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://katalog.we-online.de/em/datasheet/6130xx21821.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created by"; Value = "Karrer Zheng"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created Date"; Value = "29 March 2013"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "W¨¹rth Elektronik eiSos GmbH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NoPins"; Value = "30"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "partNo"; Value = "61303021821"; VariantName = "[No Variations]"
+Added Component: Designator=C3(JP4-C2T)
+Add component (AddParameter): Name = "ComponentLink1 Description"; Value = "Manufacturer"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.we-online.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2 Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://katalog.we-online.de/em/datasheet/6130xx21821.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created by"; Value = "Karrer Zheng"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created Date"; Value = "29 March 2013"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "W¨¹rth Elektronik eiSos GmbH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NoPins"; Value = "08"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "partNo"; Value = "61300821821"; VariantName = "[No Variations]"
+Added Component: Designator=I2C(HEADER 4)
+Added Component: Designator=JACK DC(JACK DC 5.5)
+Add component (AddParameter): Name = "Value"; Value = "Jac DC"; VariantName = "[No Variations]"
+Added Component: Designator=LCD(LCD20X4A)
+Add component (AddParameter): Name = "Value"; Value = "LCD 20x4A"; VariantName = "[No Variations]"
+Added Component: Designator=Lora Ra-02 AI-Thinker(RA-02_AIT)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Ai-Thinker"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = "RefDes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type"; VariantName = "[No Variations]"
+Added Component: Designator=LS1(Coi Chip Speacker)
+Added Component: Designator=Q1(TO92)
+Add component (AddParameter): Name = "Value"; Value = "C9014"; VariantName = "[No Variations]"
+Added Component: Designator=U1(ESP8266 NODE MCU)
+Added Pin To Net: NetName=3.3V1 Pin=C2-6
+Added Pin To Net: NetName=3.3V1 Pin=C2-25
+Added Pin To Net: NetName=3.3V1 Pin=U1-25
+Added Net: Name=3.3V1
+Added Pin To Net: NetName=3.3V3 Pin=C1-11
+Added Pin To Net: NetName=3.3V3 Pin=C1-20
+Added Pin To Net: NetName=3.3V3 Pin=U1-11
+Added Net: Name=3.3V3
+Added Pin To Net: NetName=3.3V Pin=C2-15
+Added Pin To Net: NetName=3.3V Pin=C2-16
+Added Pin To Net: NetName=3.3V Pin=C3-1
+Added Pin To Net: NetName=3.3V Pin=Lora Ra-02 AI-Thinker-3
+Added Pin To Net: NetName=3.3V Pin=U1-16
+Added Net: Name=3.3V
+Added Pin To Net: NetName=5V Pin=C1-15
+Added Pin To Net: NetName=5V Pin=C1-16
+Added Pin To Net: NetName=5V Pin=I2C-3
+Added Pin To Net: NetName=5V Pin=JACK DC-1
+Added Pin To Net: NetName=5V Pin=LS1-1
+Added Pin To Net: NetName=5V Pin=U1-15
+Added Net: Name=5V
+Added Pin To Net: NetName=A0 Pin=C1-1
+Added Pin To Net: NetName=A0 Pin=C1-30
+Added Pin To Net: NetName=A0 Pin=U1-1
+Added Net: Name=A0
+Added Pin To Net: NetName=COI Pin=C1-4
+Added Pin To Net: NetName=COI Pin=C1-27
+Added Pin To Net: NetName=COI Pin=Q1-3
+Added Pin To Net: NetName=COI Pin=U1-4
+Added Net: Name=COI
+Added Pin To Net: NetName=D0 Pin=C1-13
+Added Pin To Net: NetName=D0 Pin=C1-18
+Added Pin To Net: NetName=D0 Pin=C2-1
+Added Pin To Net: NetName=D0 Pin=C2-30
+Added Pin To Net: NetName=D0 Pin=C3-7
+Added Pin To Net: NetName=D0 Pin=Lora Ra-02 AI-Thinker-4
+Added Pin To Net: NetName=D0 Pin=U1-13
+Added Pin To Net: NetName=D0 Pin=U1-30
+Added Net: Name=D0
+Added Pin To Net: NetName=D1 Pin=C2-2
+Added Pin To Net: NetName=D1 Pin=C2-29
+Added Pin To Net: NetName=D1 Pin=C3-4
+Added Pin To Net: NetName=D1 Pin=Lora Ra-02 AI-Thinker-5
+Added Pin To Net: NetName=D1 Pin=U1-29
+Added Net: Name=D1
+Added Pin To Net: NetName=D2 Pin=C2-3
+Added Pin To Net: NetName=D2 Pin=C2-28
+Added Pin To Net: NetName=D2 Pin=I2C-2
+Added Pin To Net: NetName=D2 Pin=U1-28
+Added Net: Name=D2
+Added Pin To Net: NetName=D3 Pin=C2-4
+Added Pin To Net: NetName=D3 Pin=C2-27
+Added Pin To Net: NetName=D3 Pin=I2C-1
+Added Pin To Net: NetName=D3 Pin=U1-27
+Added Net: Name=D3
+Added Pin To Net: NetName=D4 Pin=C2-5
+Added Pin To Net: NetName=D4 Pin=C2-26
+Added Pin To Net: NetName=D4 Pin=U1-26
+Added Net: Name=D4
+Added Pin To Net: NetName=D5 Pin=C2-8
+Added Pin To Net: NetName=D5 Pin=C2-23
+Added Pin To Net: NetName=D5 Pin=C3-6
+Added Pin To Net: NetName=D5 Pin=Lora Ra-02 AI-Thinker-12
+Added Pin To Net: NetName=D5 Pin=U1-23
+Added Net: Name=D5
+Added Pin To Net: NetName=D6 Pin=C2-9
+Added Pin To Net: NetName=D6 Pin=C2-22
+Added Pin To Net: NetName=D6 Pin=C3-5
+Added Pin To Net: NetName=D6 Pin=Lora Ra-02 AI-Thinker-13
+Added Pin To Net: NetName=D6 Pin=U1-22
+Added Net: Name=D6
+Added Pin To Net: NetName=D7 Pin=C2-10
+Added Pin To Net: NetName=D7 Pin=C2-21
+Added Pin To Net: NetName=D7 Pin=C3-3
+Added Pin To Net: NetName=D7 Pin=Lora Ra-02 AI-Thinker-14
+Added Pin To Net: NetName=D7 Pin=U1-21
+Added Net: Name=D7
+Added Pin To Net: NetName=D8 Pin=C2-11
+Added Pin To Net: NetName=D8 Pin=C2-20
+Added Pin To Net: NetName=D8 Pin=C3-2
+Added Pin To Net: NetName=D8 Pin=Lora Ra-02 AI-Thinker-15
+Added Pin To Net: NetName=D8 Pin=U1-20
+Added Net: Name=D8
+Added Pin To Net: NetName=EN Pin=C1-12
+Added Pin To Net: NetName=EN Pin=C1-19
+Added Pin To Net: NetName=EN Pin=U1-12
+Added Net: Name=EN
+Added Pin To Net: NetName=GND Pin=C1-2
+Added Pin To Net: NetName=GND Pin=C1-10
+Added Pin To Net: NetName=GND Pin=C1-14
+Added Pin To Net: NetName=GND Pin=C1-17
+Added Pin To Net: NetName=GND Pin=C1-21
+Added Pin To Net: NetName=GND Pin=C1-29
+Added Pin To Net: NetName=GND Pin=C2-7
+Added Pin To Net: NetName=GND Pin=C2-14
+Added Pin To Net: NetName=GND Pin=C2-17
+Added Pin To Net: NetName=GND Pin=C2-24
+Added Pin To Net: NetName=GND Pin=C3-8
+Added Pin To Net: NetName=GND Pin=I2C-4
+Added Pin To Net: NetName=GND Pin=JACK DC-2
+Added Pin To Net: NetName=GND Pin=JACK DC-3
+Added Pin To Net: NetName=GND Pin=Lora Ra-02 AI-Thinker-1
+Added Pin To Net: NetName=GND Pin=Lora Ra-02 AI-Thinker-2
+Added Pin To Net: NetName=GND Pin=Lora Ra-02 AI-Thinker-9
+Added Pin To Net: NetName=GND Pin=Lora Ra-02 AI-Thinker-16
+Added Pin To Net: NetName=GND Pin=Q1-1
+Added Pin To Net: NetName=GND Pin=U1-2
+Added Pin To Net: NetName=GND Pin=U1-10
+Added Pin To Net: NetName=GND Pin=U1-14
+Added Pin To Net: NetName=GND Pin=U1-17
+Added Pin To Net: NetName=GND Pin=U1-24
+Added Net: Name=GND
+Added Pin To Net: NetName=NetLS1_2 Pin=LS1-2
+Added Pin To Net: NetName=NetLS1_2 Pin=Q1-2
+Added Net: Name=NetLS1_2
+Added Pin To Net: NetName=RX Pin=C2-12
+Added Pin To Net: NetName=RX Pin=C2-19
+Added Pin To Net: NetName=RX Pin=U1-19
+Added Net: Name=RX
+Added Pin To Net: NetName=S1 Pin=C1-6
+Added Pin To Net: NetName=S1 Pin=C1-25
+Added Pin To Net: NetName=S1 Pin=U1-6
+Added Net: Name=S1
+Added Pin To Net: NetName=S2 Pin=C1-5
+Added Pin To Net: NetName=S2 Pin=C1-26
+Added Pin To Net: NetName=S2 Pin=U1-5
+Added Net: Name=S2
+Added Pin To Net: NetName=SC  Pin=C1-7
+Added Pin To Net: NetName=SC  Pin=C1-24
+Added Pin To Net: NetName=SC  Pin=U1-7
+Added Net: Name=SC 
+Added Pin To Net: NetName=SD Pin=C1-8
+Added Pin To Net: NetName=SD Pin=C1-23
+Added Pin To Net: NetName=SD Pin=U1-8
+Added Net: Name=SD
+Added Pin To Net: NetName=SK Pin=C1-9
+Added Pin To Net: NetName=SK Pin=C1-22
+Added Pin To Net: NetName=SK Pin=U1-9
+Added Net: Name=SK
+Added Pin To Net: NetName=TX Pin=C2-13
+Added Pin To Net: NetName=TX Pin=C2-18
+Added Pin To Net: NetName=TX Pin=U1-18
+Added Net: Name=TX
+Added Pin To Net: NetName=VV Pin=C1-3
+Added Pin To Net: NetName=VV Pin=C1-28
+Added Pin To Net: NetName=VV Pin=U1-3
+Added Net: Name=VV
+Added Class: Name=SCH_TRAM_THU
+Added Room: Name=SCH_TRAM_THU

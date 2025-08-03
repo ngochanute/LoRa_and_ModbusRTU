@@ -1,0 +1,162 @@
+Added Component: Designator=C_1(tu hoa 8mm)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH008300"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? Hóa 1000uF 16V 8x20MM"; VariantName = "[No Variations]"
+Added Component: Designator=C_2(tu gom)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004761"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? g?m 104 100nF 50V"; VariantName = "[No Variations]"
+Added Component: Designator=C_3(tu hoa 10mm)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH006614"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? Hóa 1000uF 10V 10x12MM"; VariantName = "[No Variations]"
+Added Component: Designator=C_4(tu gom)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004761"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? g?m 104 100nF 50V"; VariantName = "[No Variations]"
+Added Component: Designator=CAM BIEN SHT20(KF4-5)
+Add component (AddParameter): Name = "ComponentLink1 Description"; Value = "Manufacturer"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1 URL"; Value = "http://www.we-online.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2 Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2 URL"; Value = "http://katalog.we-online.de/em/datasheet/6911337100xx.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created By"; Value = "Baojun Chen"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created Date"; Value = "4-Aug-15"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "W¨¹rth Elektronik eiSos GmbH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NoPins"; Value = "4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNo"; Value = "691133710004"; VariantName = "[No Variations]"
+Added Component: Designator=IC_on_ap1(QTO-220)
+Add component (AddParameter): Name = "Value"; Value = "LM7805"; VariantName = "[No Variations]"
+Added Component: Designator=J2(KF3-5.08)
+Add component (AddParameter): Name = "ComponentLink1 Description"; Value = "Manufacturer"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.we-online.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2 Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://katalog.we-online.de/em/datasheet/6911031100xx.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created by"; Value = "Karrer Zheng"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created Date"; Value = "29 October 2013"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Würth Elektronik eiSos GmbH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NoPins"; Value = "3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "partNo"; Value = "691103110003"; VariantName = "[No Variations]"
+Added Component: Designator=JACK_DC(JACK DC 5.5)
+Add component (AddParameter): Name = "Value"; Value = "Jac DC"; VariantName = "[No Variations]"
+Added Component: Designator=JP1(JP 1x4 CT)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004006"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Jump Ðon Cái 2.54MM 1x20P Th?ng"; VariantName = "[No Variations]"
+Added Component: Designator=ledN(LED-1206-Green)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH002947"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "LED1206 Màu Xanh Lá (Green)"; VariantName = "[No Variations]"
+Added Component: Designator=Lora Ra-02 AI-Thinker_(RA-02_AIT)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Ai-Thinker"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = "RefDes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type"; VariantName = "[No Variations]"
+Added Component: Designator=RELAY(KF4-5.08)
+Add component (AddParameter): Name = "ComponentLink1 Description"; Value = "Manufacturer"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1 URL"; Value = "http://www.we-online.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2 Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2 URL"; Value = "http://katalog.we-online.de/em/datasheet/6911337100xx.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created By"; Value = "Baojun Chen"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created Date"; Value = "4-Aug-15"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "W¨¹rth Elektronik eiSos GmbH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NoPins"; Value = "4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNo"; Value = "691133710004"; VariantName = "[No Variations]"
+Added Component: Designator=Rled(tro smd 0805)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH005307"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 5% 4.7k"; VariantName = "[No Variations]"
+Added Component: Designator=U2(ESP8266 NODE MCU)
+Added Pin To Net: NetName=3.3V_a Pin=JP1-1
+Added Pin To Net: NetName=3.3V_a Pin=U2-11
+Added Net: Name=3.3V_a
+Added Pin To Net: NetName=3.3V_b Pin=Lora Ra-02 AI-Thinker_-3
+Added Pin To Net: NetName=3.3V_b Pin=U2-25
+Added Net: Name=3.3V_b
+Added Pin To Net: NetName=5V Pin=C_3-1
+Added Pin To Net: NetName=5V Pin=C_4-1
+Added Pin To Net: NetName=5V Pin=IC_on_ap1-3
+Added Pin To Net: NetName=5V Pin=Rled-2
+Added Pin To Net: NetName=5V Pin=U2-15
+Added Net: Name=5V
+Added Pin To Net: NetName=12V Pin=C_1-1
+Added Pin To Net: NetName=12V Pin=C_2-1
+Added Pin To Net: NetName=12V Pin=CAM BIEN SHT20-1
+Added Pin To Net: NetName=12V Pin=IC_on_ap1-1
+Added Pin To Net: NetName=12V Pin=JACK_DC-1
+Added Pin To Net: NetName=12V Pin=RELAY-1
+Added Net: Name=12V
+Added Pin To Net: NetName=A Pin=CAM BIEN SHT20-3
+Added Pin To Net: NetName=A Pin=J2-3
+Added Pin To Net: NetName=A Pin=RELAY-3
+Added Net: Name=A
+Added Pin To Net: NetName=B Pin=CAM BIEN SHT20-4
+Added Pin To Net: NetName=B Pin=J2-2
+Added Pin To Net: NetName=B Pin=RELAY-4
+Added Net: Name=B
+Added Pin To Net: NetName=DO Pin=Lora Ra-02 AI-Thinker_-5
+Added Pin To Net: NetName=DO Pin=U2-29
+Added Net: Name=DO
+Added Pin To Net: NetName=GND Pin=C_1-2
+Added Pin To Net: NetName=GND Pin=C_2-2
+Added Pin To Net: NetName=GND Pin=C_3-2
+Added Pin To Net: NetName=GND Pin=C_4-2
+Added Pin To Net: NetName=GND Pin=CAM BIEN SHT20-2
+Added Pin To Net: NetName=GND Pin=IC_on_ap1-2
+Added Pin To Net: NetName=GND Pin=J2-1
+Added Pin To Net: NetName=GND Pin=JACK_DC-2
+Added Pin To Net: NetName=GND Pin=JACK_DC-3
+Added Pin To Net: NetName=GND Pin=JP1-4
+Added Pin To Net: NetName=GND Pin=ledN-2
+Added Pin To Net: NetName=GND Pin=Lora Ra-02 AI-Thinker_-1
+Added Pin To Net: NetName=GND Pin=Lora Ra-02 AI-Thinker_-2
+Added Pin To Net: NetName=GND Pin=Lora Ra-02 AI-Thinker_-9
+Added Pin To Net: NetName=GND Pin=Lora Ra-02 AI-Thinker_-16
+Added Pin To Net: NetName=GND Pin=RELAY-2
+Added Pin To Net: NetName=GND Pin=U2-14
+Added Net: Name=GND
+Added Pin To Net: NetName=MISO Pin=Lora Ra-02 AI-Thinker_-13
+Added Pin To Net: NetName=MISO Pin=U2-22
+Added Net: Name=MISO
+Added Pin To Net: NetName=MOSI Pin=Lora Ra-02 AI-Thinker_-14
+Added Pin To Net: NetName=MOSI Pin=U2-21
+Added Net: Name=MOSI
+Added Pin To Net: NetName=NetledN_1 Pin=ledN-1
+Added Pin To Net: NetName=NetledN_1 Pin=Rled-1
+Added Net: Name=NetledN_1
+Added Pin To Net: NetName=NSS Pin=Lora Ra-02 AI-Thinker_-15
+Added Pin To Net: NetName=NSS Pin=U2-20
+Added Net: Name=NSS
+Added Pin To Net: NetName=RST Pin=Lora Ra-02 AI-Thinker_-4
+Added Pin To Net: NetName=RST Pin=U2-30
+Added Net: Name=RST
+Added Pin To Net: NetName=RX Pin=JP1-2
+Added Pin To Net: NetName=RX Pin=U2-28
+Added Net: Name=RX
+Added Pin To Net: NetName=SCK Pin=Lora Ra-02 AI-Thinker_-12
+Added Pin To Net: NetName=SCK Pin=U2-23
+Added Net: Name=SCK
+Added Pin To Net: NetName=TX Pin=JP1-3
+Added Pin To Net: NetName=TX Pin=U2-27
+Added Net: Name=TX
+Added Class: Name=SCH_TRAM_PHAT
+Added Room: Name=SCH_TRAM_PHAT

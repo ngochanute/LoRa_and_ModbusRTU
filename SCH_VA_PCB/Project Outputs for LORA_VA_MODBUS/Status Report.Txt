@@ -1,0 +1,10 @@
+Output: Report Board Stack
+Type  : Report Board Stack
+From  : Project [LORA_VA_MODBUS.PrjPcb]
+   Generated File[PCB_GATEWAY.xls]
+
+
+Files Generated   : 1
+Documents Printed : 0
+
+Finished Output Generation At 11:52:41 AM On 11/27/2024

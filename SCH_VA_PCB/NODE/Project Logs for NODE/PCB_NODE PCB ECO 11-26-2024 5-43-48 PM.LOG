@@ -1,0 +1,168 @@
+Removed Pin From Net: NetName=12V Pin=CAM BIEN SHT20-1
+Removed Pin From Net: NetName=GND Pin=CAM BIEN SHT20-2
+Removed Pin From Net: NetName=GND Pin=J2-1
+Removed Pin From Net: NetName=12V Pin=RELAY-1
+Removed Pin From Net: NetName=GND Pin=RELAY-2
+Removed Member From Class: ClassName=SCH_TRAM_PHAT Member=J2
+Removed Member From Class: ClassName=SCH_TRAM_PHAT Member=RELAY
+Change Component Comment : Designator=U2 Old Comment=ESP8266 NODE MCU New Comment=
+Change Component Comment : Designator=JP1 Old Comment=TTL TO RS485 New Comment=
+Change Component Designator: OldDesignator=CAM BIEN SHT20 NewDesignator=CAM BIEN SHT20 + RELAY
+Added Component: Designator=C1(JP15-C2T)
+Add component (AddParameter): Name = "ComponentLink1 Description"; Value = "Manufacturer"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.we-online.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2 Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://katalog.we-online.de/em/datasheet/6130xx21821.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created by"; Value = "Karrer Zheng"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created Date"; Value = "29 March 2013"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "W¨¹rth Elektronik eiSos GmbH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NoPins"; Value = "30"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "partNo"; Value = "61303021821"; VariantName = "[No Variations]"
+Added Component: Designator=C2(JP15-C2T)
+Add component (AddParameter): Name = "ComponentLink1 Description"; Value = "Manufacturer"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.we-online.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2 Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://katalog.we-online.de/em/datasheet/6130xx21821.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created by"; Value = "Karrer Zheng"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created Date"; Value = "29 March 2013"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "W¨¹rth Elektronik eiSos GmbH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NoPins"; Value = "30"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "partNo"; Value = "61303021821"; VariantName = "[No Variations]"
+Added Component: Designator=C_TT(JP4-C2T)
+Add component (AddParameter): Name = "ComponentLink1 Description"; Value = "Manufacturer"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.we-online.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2 Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://katalog.we-online.de/em/datasheet/6130xx21821.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created by"; Value = "Karrer Zheng"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created Date"; Value = "29 March 2013"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "W¨¹rth Elektronik eiSos GmbH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NoPins"; Value = "08"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "partNo"; Value = "61300821821"; VariantName = "[No Variations]"
+Added Component: Designator=KF1(Con 2 KF301 5.08)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH000987"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "CON 2 KF301-2P 5.08MM Xanh Duong"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C1-2
+Added Pin To Net: NetName=GND Pin=C1-10
+Added Pin To Net: NetName=GND Pin=C1-14
+Added Pin To Net: NetName=5V Pin=C1-15
+Added Pin To Net: NetName=5V Pin=C1-16
+Added Pin To Net: NetName=GND Pin=C1-17
+Added Pin To Net: NetName=GND Pin=C1-21
+Added Pin To Net: NetName=GND Pin=C1-29
+Added Pin To Net: NetName=GND Pin=C2-7
+Added Pin To Net: NetName=GND Pin=C2-14
+Added Pin To Net: NetName=GND Pin=C2-17
+Added Pin To Net: NetName=GND Pin=C2-24
+Added Pin To Net: NetName=GND Pin=C_TT-8
+Added Pin To Net: NetName=12V Pin=CAM BIEN SHT20 + RELAY-3
+Added Pin To Net: NetName=GND Pin=CAM BIEN SHT20 + RELAY-4
+Added Pin To Net: NetName=GND Pin=KF1-1
+Added Pin To Net: NetName=12V Pin=KF1-2
+Added Pin To Net: NetName=GND Pin=U2-2
+Added Pin To Net: NetName=GND Pin=U2-10
+Added Pin To Net: NetName=3.3V1 Pin=C2-6
+Added Pin To Net: NetName=3.3V1 Pin=C2-25
+Added Pin To Net: NetName=3.3V1 Pin=C_TT-1
+Added Pin To Net: NetName=3.3V1 Pin=Lora Ra-02 AI-Thinker_-3
+Added Net: Name=3.3V1
+Added Pin To Net: NetName=3.3V2 Pin=C2-15
+Added Pin To Net: NetName=3.3V2 Pin=C2-16
+Added Net: Name=3.3V2
+Added Pin To Net: NetName=3.3V3 Pin=C1-11
+Added Pin To Net: NetName=3.3V3 Pin=C1-20
+Added Pin To Net: NetName=3.3V3 Pin=JP1-1
+Added Pin To Net: NetName=3.3V3 Pin=U2-11
+Added Net: Name=3.3V3
+Added Pin To Net: NetName=A0 Pin=C1-1
+Added Pin To Net: NetName=A0 Pin=C1-30
+Added Pin To Net: NetName=A0 Pin=U2-1
+Added Net: Name=A0
+Added Pin To Net: NetName=D0 Pin=C1-13
+Added Pin To Net: NetName=D0 Pin=C1-18
+Added Pin To Net: NetName=D0 Pin=C2-1
+Added Pin To Net: NetName=D0 Pin=C2-30
+Added Pin To Net: NetName=D0 Pin=C_TT-7
+Added Pin To Net: NetName=D0 Pin=Lora Ra-02 AI-Thinker_-4
+Added Pin To Net: NetName=D0 Pin=U2-13
+Added Net: Name=D0
+Added Pin To Net: NetName=D1 Pin=C2-2
+Added Pin To Net: NetName=D1 Pin=C2-29
+Added Pin To Net: NetName=D1 Pin=C_TT-4
+Added Pin To Net: NetName=D1 Pin=Lora Ra-02 AI-Thinker_-5
+Added Net: Name=D1
+Added Pin To Net: NetName=D2 Pin=C2-3
+Added Pin To Net: NetName=D2 Pin=C2-12
+Added Pin To Net: NetName=D2 Pin=C2-19
+Added Pin To Net: NetName=D2 Pin=C2-28
+Added Pin To Net: NetName=D2 Pin=JP1-3
+Added Net: Name=D2
+Added Pin To Net: NetName=D3 Pin=C2-4
+Added Pin To Net: NetName=D3 Pin=C2-13
+Added Pin To Net: NetName=D3 Pin=C2-18
+Added Pin To Net: NetName=D3 Pin=C2-27
+Added Pin To Net: NetName=D3 Pin=JP1-2
+Added Net: Name=D3
+Added Pin To Net: NetName=D4 Pin=C2-5
+Added Pin To Net: NetName=D4 Pin=C2-26
+Added Net: Name=D4
+Added Pin To Net: NetName=D5 Pin=C2-8
+Added Pin To Net: NetName=D5 Pin=C2-23
+Added Pin To Net: NetName=D5 Pin=C_TT-6
+Added Pin To Net: NetName=D5 Pin=Lora Ra-02 AI-Thinker_-12
+Added Net: Name=D5
+Added Pin To Net: NetName=D6 Pin=C2-9
+Added Pin To Net: NetName=D6 Pin=C2-22
+Added Pin To Net: NetName=D6 Pin=C_TT-5
+Added Pin To Net: NetName=D6 Pin=Lora Ra-02 AI-Thinker_-13
+Added Net: Name=D6
+Added Pin To Net: NetName=D7 Pin=C2-10
+Added Pin To Net: NetName=D7 Pin=C2-21
+Added Pin To Net: NetName=D7 Pin=C_TT-3
+Added Pin To Net: NetName=D7 Pin=Lora Ra-02 AI-Thinker_-14
+Added Net: Name=D7
+Added Pin To Net: NetName=D8 Pin=C2-11
+Added Pin To Net: NetName=D8 Pin=C2-20
+Added Pin To Net: NetName=D8 Pin=C_TT-2
+Added Pin To Net: NetName=D8 Pin=Lora Ra-02 AI-Thinker_-15
+Added Net: Name=D8
+Added Pin To Net: NetName=EN Pin=C1-12
+Added Pin To Net: NetName=EN Pin=C1-19
+Added Pin To Net: NetName=EN Pin=U2-12
+Added Net: Name=EN
+Added Pin To Net: NetName=S1 Pin=C1-6
+Added Pin To Net: NetName=S1 Pin=C1-25
+Added Pin To Net: NetName=S1 Pin=U2-6
+Added Net: Name=S1
+Added Pin To Net: NetName=S2 Pin=C1-5
+Added Pin To Net: NetName=S2 Pin=C1-26
+Added Pin To Net: NetName=S2 Pin=U2-5
+Added Net: Name=S2
+Added Pin To Net: NetName=S3 Pin=C1-4
+Added Pin To Net: NetName=S3 Pin=C1-27
+Added Pin To Net: NetName=S3 Pin=U2-4
+Added Net: Name=S3
+Added Pin To Net: NetName=SC  Pin=C1-7
+Added Pin To Net: NetName=SC  Pin=C1-24
+Added Pin To Net: NetName=SC  Pin=U2-7
+Added Net: Name=SC 
+Added Pin To Net: NetName=SD Pin=C1-8
+Added Pin To Net: NetName=SD Pin=C1-23
+Added Pin To Net: NetName=SD Pin=U2-8
+Added Net: Name=SD
+Added Pin To Net: NetName=SK Pin=C1-9
+Added Pin To Net: NetName=SK Pin=C1-22
+Added Pin To Net: NetName=SK Pin=U2-9
+Added Net: Name=SK
+Added Pin To Net: NetName=VV Pin=C1-3
+Added Pin To Net: NetName=VV Pin=C1-28
+Added Pin To Net: NetName=VV Pin=U2-3
+Added Net: Name=VV
+Added Member To Class: ClassName=SCH_TRAM_PHAT Member=Component C1 JP15x2
+Added Member To Class: ClassName=SCH_TRAM_PHAT Member=Component C2 JP15x2
+Added Member To Class: ClassName=SCH_TRAM_PHAT Member=Component C_TT JP4x2
+Added Member To Class: ClassName=SCH_TRAM_PHAT Member=Component KF1
+Added Room: Name=SCH_TRAM_PHAT

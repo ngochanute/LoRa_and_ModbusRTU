@@ -1,0 +1,38 @@
+Added Component: Designator=LED_N?(LED-5MM-Green)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH008969"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "LED 5MM Ph? Xanh (1000c)"; VariantName = "[No Variations]"
+Added Component: Designator=Lora Ra-02 AI-Thinker(RA-02_AIT)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Ai-Thinker"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = "RefDes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type"; VariantName = "[No Variations]"
+Added Component: Designator=Rled?(tro vach 1/4w)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH007309"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? V?ch 1/4w 5% 300R"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=LED_N?-2
+Added Pin To Net: NetName=GND Pin=Lora Ra-02 AI-Thinker-1
+Added Pin To Net: NetName=GND Pin=Lora Ra-02 AI-Thinker-2
+Added Pin To Net: NetName=3.3V Pin=Lora Ra-02 AI-Thinker-3
+Added Pin To Net: NetName=D0 Pin=Lora Ra-02 AI-Thinker-4
+Added Pin To Net: NetName=D1 Pin=Lora Ra-02 AI-Thinker-5
+Added Pin To Net: NetName=GND Pin=Lora Ra-02 AI-Thinker-9
+Added Pin To Net: NetName=D5 Pin=Lora Ra-02 AI-Thinker-12
+Added Pin To Net: NetName=D6 Pin=Lora Ra-02 AI-Thinker-13
+Added Pin To Net: NetName=D7 Pin=Lora Ra-02 AI-Thinker-14
+Added Pin To Net: NetName=D8 Pin=Lora Ra-02 AI-Thinker-15
+Added Pin To Net: NetName=GND Pin=Lora Ra-02 AI-Thinker-16
+Added Pin To Net: NetName=5V Pin=Rled?-2
+Added Pin To Net: NetName=NetLED_N?_1 Pin=LED_N?-1
+Added Pin To Net: NetName=NetLED_N?_1 Pin=Rled?-1
+Added Net: Name=NetLED_N?_1
+Added Member To Class: ClassName=SCH_TRAM_THU Member=Component LED_N? LED 5mm
+Added Member To Class: ClassName=SCH_TRAM_THU Member=Component Lora Ra-02 AI-Thinker RA-02
+Added Member To Class: ClassName=SCH_TRAM_THU Member=Component Rled? 300R
+Added Room: Name=SCH_TRAM_THU
